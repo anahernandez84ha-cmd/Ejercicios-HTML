@@ -1,0 +1,31 @@
+.tabla{
+    border: 2px solid black;
+}
+
+.encabezado{ 
+    text-shadow: 10px grey;
+    padding: 10px;
+    
+}
+
+tbody{
+    border: 2px solid black;
+    text-align: center;
+    padding: 30px;
+}
+
+h1.titulo{
+    text-align: center;
+    text-shadow: 10px lightgray;
+}
+
+td{
+    padding: 5px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+td:hover{
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}

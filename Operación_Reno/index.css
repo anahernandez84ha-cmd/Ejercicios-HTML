@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f0f0f0;
+}
+
+header{
+    border: 2px solid red;
+    border-radius: 8px;
+    background: #ffe4e4;
+    text-align: center;
+    padding: 10px;
+    max-width: 800px;
+    margin: 20px auto 0 auto;
+}
+
+main{
+    border: 2px solid black;
+    width: 800px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    background: white;
+}
+
+#trineo{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+#trineo div{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+#trineo img{
+    width: 200px;
+    display: block;
+}
+
+#renos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px 0;
+}
+
+.reno-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reno-item img{
+    width: 80px;
+}
+
+.derecha img{
+    transform: scaleX(-1);
+}
+
+.nombres p{
+    font-style: italic;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 0.7rem;
+    color: grey;
+}
+
+.izquierda{
+    grid-column: 1;
+    justify-content: flex-end;
+}
+
+.derecha{
+    grid-column: 3;
+    justify-content: flex-start;
+}
+
+.centro{
+    grid-column: 2;
+    grid-row: 5;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    align-self: center;
+    margin-top: -60px;
+}
+
+.centro .nombres p{
+    color: red;
+    font-weight: bold;
+}

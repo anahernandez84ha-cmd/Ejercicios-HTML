@@ -1,0 +1,58 @@
+.menu a{
+    display: inline;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.menu a:hover{
+    color: blue;
+}
+
+#btn-ocultar:hover + .menu, .ocultar{
+    display: none;
+}
+
+.perfil{
+    border: 2px solid grey;
+    padding: 10px;
+    width: 350px;
+    border-radius: 8px;
+}
+
+.foto{
+    display: inline-block;
+    width: 80px;
+    margin-right: 10px;
+}
+
+.info{
+    display: inline-block;
+    width: 240px;
+    vertical-align: top;
+}
+
+.nombre::before{
+    content: "\2B50 ";
+    color: gold;
+    font-size: 1,2rem;
+}
+
+.btn{
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(111, 194, 239);
+    color: white;
+    border-radius: 10px;
+}
+
+.btn:hover{
+    background-color: rgb(179, 227, 237);
+}
+
+.btn:active{
+    background-color: rgb(96, 124, 141);
+}
+
